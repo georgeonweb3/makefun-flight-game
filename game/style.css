@@ -1,0 +1,28 @@
+/* Sky Courier — page chrome only. The game itself is drawn on the canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0b1524; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #eaf6ff;
+}
+main { width: min(1280px, 100vw); padding: 12px; }
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.55);
+  background: #2f6fb2;
+  touch-action: none;
+  cursor: crosshair;
+}
+.help {
+  margin: 12px 4px 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #9fc6e0;
+}
